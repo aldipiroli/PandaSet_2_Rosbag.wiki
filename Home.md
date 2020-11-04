@@ -1,0 +1,2 @@
+Welcome to the PandaSet_2_Rosbag wiki!
+This repository allows you to convert the [Pandaset dataset](https://scale.com/open-datasets/pandaset) to rosbag, so it can be played and viewed in RVIZ for example.
